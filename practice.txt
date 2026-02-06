@@ -2,3 +2,4 @@ Hello Git
 This is a new line.
 good
 這是藍色分支的功能
+這是紅色的 
