@@ -1,1 +1,5 @@
 1. Original Line
+
+2. Staged Line (已暫存)
+
+3. Working Line (還沒暫存)
